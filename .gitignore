@@ -1,0 +1,15 @@
+```text
+# Front-end dependencies & builds
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Back-end dependencies & environments
+backend/venv/
+backend/__pycache__/
+backend/.pytest_cache/
+
+# Super critical: NEVER push these to GitHub
+.env
+.env.local
+backend/.env
